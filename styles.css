@@ -4,25 +4,33 @@
     font-family: sans-serif;
     box-sizing: border-box;
 }
+body {
+    background-image: url(img/bckground.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
 
 .container {
     width: 100%;
     min-height: 100vh;
-    background: linear-gradient(130deg, #22a1b5, #c1018e);
     padding: 10px;
 }
 
 .todo-app {
     width: 100%px;
     max-width: 540px;
-    background: white;
+    border: 3px solid rgb(178, 196, 17);
+    box-shadow: 0 0 20px yellow;
+    backdrop-filter: blur(10px);
+    background: transparent;
     margin: 100px auto 20px;
     padding: 40px 30px 70px;
     border-radius: 20px; 
 }
 
 .todo-app h2 {
-    color: rgb(10, 58, 161);
+    color: rgb(255, 221, 0);
     display: flex;
     align-items: center;
     margin-bottom: 20px;
@@ -38,18 +46,25 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: rgb(239, 224, 224);
+    border: 2px solid rgb(255, 255, 255);
+    background: transparent;
     border-radius: 30px;
     padding-left: 20px;
     margin-bottom: 25px;
 } 
 
 input {
+    color: white;
     flex: 1;
     border: none;
     outline: none;
     background: transparent;
     padding: 10px;
+}
+
+input::placeholder {
+    color: white;
+    font-size: 15px;
 }
 
 button {
@@ -64,6 +79,7 @@ button {
 }
 
 ul li{
+    color: rgb(255, 255, 255);
     list-style: none;
     font-size: 17px;
     padding: 12px 8px 12px 50px;
